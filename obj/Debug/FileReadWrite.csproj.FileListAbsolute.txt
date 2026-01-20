@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\FileReadWrite\bin\Debug\FileReadWrite.exe.config
+C:\Users\Student\source\repos\FileReadWrite\bin\Debug\FileReadWrite.exe
+C:\Users\Student\source\repos\FileReadWrite\bin\Debug\FileReadWrite.pdb
+C:\Users\Student\source\repos\FileReadWrite\obj\Debug\FileReadWrite.csprojAssemblyReference.cache
+C:\Users\Student\source\repos\FileReadWrite\obj\Debug\FileReadWrite.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\FileReadWrite\obj\Debug\FileReadWrite.exe
+C:\Users\Student\source\repos\FileReadWrite\obj\Debug\FileReadWrite.pdb
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\bin\Debug\FileReadWrite.exe.config
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\bin\Debug\FileReadWrite.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\bin\Debug\FileReadWrite.pdb
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\obj\Debug\FileReadWrite.csproj.AssemblyReference.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\obj\Debug\FileReadWrite.csproj.CoreCompileInputs.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\obj\Debug\FileReadWrite.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS1624\Practicals\FileReadWrite\obj\Debug\FileReadWrite.pdb
